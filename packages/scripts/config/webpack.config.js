@@ -459,4 +459,3 @@ if ( hasExperimentalModulesFlag ) {
 	module.exports = [ scriptConfig, moduleConfig ];
 } else {
 	module.exports = scriptConfig;
-}
